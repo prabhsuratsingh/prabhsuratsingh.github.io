@@ -137,3 +137,30 @@
     border-width: 0;
   }
 }
+
+
+/* Markdown tables */
+article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+article th,
+article td {
+  padding: 10px 16px;
+  text-align: left;
+}
+
+article thead {
+  border-bottom: 2px solid #ddd;
+}
+
+article tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+/* Space between a table and the following paragraph */
+article table + p {
+  margin-top: 1.5rem;
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="640" role="img" aria-label="Diagram: a pilot measures disagreement, then a threshold check picks either a small budget of 100 rollouts or a large budget of K_max rollouts">
+  <style>svg{color:#1f2328;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}</style>
+  <rect x="0" y="0" width="100%" height="100%" rx="8" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <rect x="10" y="60" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="75" y="82" text-anchor="middle" font-size="14" fill="currentColor">Current state</text>
+  <text x="75" y="99" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.7">+ current plan</text>
+
+  <rect x="180" y="60" width="140" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="250" y="82" text-anchor="middle" font-size="14" fill="currentColor">Pilot rollouts</text>
+  <text x="250" y="99" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.7">measure disagreement</text>
+
+  <polygon points="410,45 470,85 410,125 350,85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="410" y="82" text-anchor="middle" font-size="13" fill="currentColor">Above</text>
+  <text x="410" y="97" text-anchor="middle" font-size="13" fill="currentColor">threshold?</text>
+
+  <rect x="500" y="10" width="130" height="46" rx="8" fill="#e8743b" fill-opacity="0.18" stroke="#e8743b" stroke-width="1.5"/>
+  <text x="565" y="31" text-anchor="middle" font-size="14" fill="currentColor">Yes: K_max</text>
+  <text x="565" y="47" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.7">thousands of rollouts</text>
+
+  <rect x="500" y="114" width="130" height="46" rx="8" fill="#2f7fd8" fill-opacity="0.18" stroke="#2f7fd8" stroke-width="1.5"/>
+  <text x="565" y="135" text-anchor="middle" font-size="14" fill="currentColor">No: K_min</text>
+  <text x="565" y="151" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.7">100 rollouts</text>
+
+  <line x1="140" y1="85" x2="178" y2="85" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="320" y1="85" x2="348" y2="85" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"/>
+  <polyline points="440,65 480,33 498,33" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"/>
+  <polyline points="440,105 480,137 498,137" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>
