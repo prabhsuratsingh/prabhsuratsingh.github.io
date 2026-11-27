@@ -42,7 +42,7 @@ disagreement along the current plan. If it's above a threshold, the step uses
 
 <p align="center">
   <br>
-  <img src="/public/images/blog/ug-mppi/gating-diagram.svg" alt="Diagram: a pilot measures disagreement, then a threshold check picks either a small budget of 100 rollouts or a large budget of K_max rollouts">
+  <img src="/images/blog/ug-mppi/gating-diagram.svg" alt="Diagram: a pilot measures disagreement, then a threshold check picks either a small budget of 100 rollouts or a large budget of K_max rollouts">
   <br>
   <em>The uncertainty-gated controller. A cheap pilot decides, every step, whether this step deserves the big budget.</em>
   <br><br>
@@ -78,7 +78,7 @@ Here's what happened on the pendulum (40 paired seeds per condition):
 
 <p align="center">
   <br>
-  <img src="/public/images/blog/ug-mppi/matched-budget.svg" alt="Grouped bar chart of pendulum success rates. In all four conditions the fixed controller at the same average budget beats the gated controller. Gated stays at 82.5 percent nominal and 50 percent under mismatch.">
+  <img src="/images/blog/ug-mppi/matched-budget.svg" alt="Grouped bar chart of pendulum success rates. In all four conditions the fixed controller at the same average budget beats the gated controller. Gated stays at 82.5 percent nominal and 50 percent under mismatch.">
   <br>
   <em>Pendulum swing-up success (GTX 1650, 40 seeds). The blue bar gets exactly the same average compute as the orange one. It wins every time.</em>
   <br><br>
@@ -177,7 +177,7 @@ Here's where that crossing landed on every machine I tried:
 
 <p align="center">
   <br>
-  <img src="/public/images/blog/ug-mppi/crossover.svg" alt="Horizontal bar chart of the crossover budget per machine: GTX 1650 about 8,200; RTX 4090 about 18,000; RTX 5090 on an Intel host about 22,500; RTX 5090 on an AMD host about 31,000; A100 about 42,000; H100 beyond 64,000 with an extrapolated value near 93,000.">
+  <img src="/images/blog/ug-mppi/crossover.svg" alt="Horizontal bar chart of the crossover budget per machine: GTX 1650 about 8,200; RTX 4090 about 18,000; RTX 5090 on an Intel host about 22,500; RTX 5090 on an AMD host about 31,000; A100 about 42,000; H100 beyond 64,000 with an extrapolated value near 93,000.">
   <br>
   <em>The crossover budget on six machines. The H100 never crossed within the largest budget tested (64,000); the dashed part is an extrapolation.</em>
   <br><br>
@@ -220,7 +220,7 @@ the shifted ones apart from normal ones? (AUC: 0.5 = coin flip, 1.0 = perfect.)
 
 <p align="center">
   <br>
-  <img src="/public/images/blog/ug-mppi/ood-detection.svg" alt="Line chart of detection AUC against shift size. AUC stays near 0.5 (chance) up to a shift of 1.5, then rises to 0.65 at 2, 0.76 at 2.5, 0.90 at 3, 0.98 at 3.5 and 0.999 at 4.">
+  <img src="/images/blog/ug-mppi/ood-detection.svg" alt="Line chart of detection AUC against shift size. AUC stays near 0.5 (chance) up to a shift of 1.5, then rises to 0.65 at 2, 0.76 at 2.5, 0.90 at 3, 0.98 at 3.5 and 0.999 at 4.">
   <br>
   <em>Disagreement as a "this is unfamiliar" detector. It only becomes reliable once the shift is large.</em>
   <br><br>
