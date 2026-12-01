@@ -2,7 +2,6 @@
 title: "Should a Robot Think Harder When It's Unsure? Testing Uncertainty-Gated Compute"
 description: "We gave a GPU controller the ability to spend more compute only when its model was uncertain. Here's what actually happened, and why the simple option won."
 date: 2026-11-01
-author: "Prabhsurat Singh"
 readTime: 20
 tags: ["reinforcement-learning", "model-based-rl", "mppi", "uncertainty", "gpu", "reproducibility"]
 ---
